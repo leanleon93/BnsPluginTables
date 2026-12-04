@@ -452,6 +452,7 @@ __int16 immune_breaker_attribute;
 			pirdeuboseu_1 = 189,
 			pirdeuboseu_2 = 190,
 			pirdeuboseu_3 = 191,
+			bongswae = 192,
 		};
 	};
 #pragma pack(pop)

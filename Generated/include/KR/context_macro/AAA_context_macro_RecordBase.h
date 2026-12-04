@@ -569,6 +569,7 @@ __int32 delay_msec_Size() const {return 10;};
 			pirdeuboseu_1 = 189,
 			pirdeuboseu_2 = 190,
 			pirdeuboseu_3 = 191,
+			bongswae = 192,
 		};
 
 		enum class key_command {

@@ -34,7 +34,7 @@ int fielditem_tableId() const {return 150;};
 signed char prob[3];
 __int32 prob_Size() const {return 3;};
 
-		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(0, 9); }
+		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(1, 0); }
 		static __int16 TableId() { return 151; }
 		static __int32 SubType() { return -1; }
 		enum class drop_case {
@@ -238,6 +238,7 @@ __int32 prob_Size() const {return 3;};
 			pirdeuboseu_1 = 189,
 			pirdeuboseu_2 = 190,
 			pirdeuboseu_3 = 191,
+			bongswae = 192,
 		};
 
 		enum class drop_place {

@@ -24,14 +24,14 @@ namespace BnsTables::EU {
 signed char item_grade;
 char Pad0[2];
 BnsTables::Shared::TableRef grade_name;
-int grade_name_tableId() const {return 444;};
+int grade_name_tableId() const {return 456;};
 __int32 mileage_max;
 BnsTables::Shared::TableRef reward_item;
-int reward_item_tableId() const {return 205;};
+int reward_item_tableId() const {return 209;};
 __int32 reward_item_count;
 
 		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(1, 0); }
-		static __int16 TableId() { return 204; }
+		static __int16 TableId() { return 208; }
 		static __int32 SubType() { return -1; }
 		enum class item_type {
 			star_stone = 0,

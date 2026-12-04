@@ -10,7 +10,7 @@ namespace BnsTables::EU {
 	{
 	public:
 		BnsTables::Shared::TableRef teleport;
-int teleport_tableId() const {return 440;};
+int teleport_tableId() const {return 452;};
 
 		static __int32 SubType() { return 22; }
 	};

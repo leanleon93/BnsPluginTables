@@ -30,10 +30,10 @@ namespace BnsTables::KR {
 __int16 mastery_level;
 char Pad0[2];
 BnsTables::Shared::TableRef quest;
-int quest_tableId() const {return 315;};
+int quest_tableId() const {return 320;};
 
 		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(1, 0); }
-		static __int16 TableId() { return 404; }
+		static __int16 TableId() { return 412; }
 		static __int32 SubType() { return -1; }
 
 	};

@@ -59,12 +59,12 @@ signed char fail_caster_effect_attribute_op;
 char Pad3[1];
 BnsTables::Shared::TableRef success_caster_filter[2];
 __int32 success_caster_filter_Size() const {return 2;};
-int success_caster_filter_tableId() const {return 152;};
+int success_caster_filter_tableId() const {return 154;};
 signed char success_caster_filter_op;
 char Pad4[3];
 BnsTables::Shared::TableRef fail_caster_filter[2];
 __int32 fail_caster_filter_Size() const {return 2;};
-int fail_caster_filter_tableId() const {return 152;};
+int fail_caster_filter_tableId() const {return 154;};
 signed char fail_caster_filter_op;
 signed char success_target_dead_state;
 __int16 success_target_flag[4];
@@ -85,12 +85,12 @@ signed char fail_target_effect_attribute_op;
 char Pad8[3];
 BnsTables::Shared::TableRef success_target_filter[2];
 __int32 success_target_filter_Size() const {return 2;};
-int success_target_filter_tableId() const {return 152;};
+int success_target_filter_tableId() const {return 154;};
 signed char success_target_filter_op;
 char Pad9[3];
 BnsTables::Shared::TableRef fail_target_filter[2];
 __int32 fail_target_filter_Size() const {return 2;};
-int fail_target_filter_tableId() const {return 152;};
+int fail_target_filter_tableId() const {return 154;};
 signed char fail_target_filter_op;
 bool fail_target_mount_linker;
 bool fail_target_mount_linked;
@@ -100,7 +100,7 @@ bool fail_target_catch_linker;
 bool fail_target_catch_linked;
 char Pad10[1];
 BnsTables::Shared::TableRef gather_range;
-int gather_range_tableId() const {return 373;};
+int gather_range_tableId() const {return 382;};
 __int16 check_style_score;
 __int16 check_hp_value;
 signed char check_hp_type;
@@ -117,14 +117,14 @@ signed char fail_caster_move_state[9];
 __int32 fail_caster_move_state_Size() const {return 9;};
 signed char move_type;
 char Pad12[2];
-__int32 prev_combo_id[4];
-__int32 prev_combo_id_Size() const {return 4;};
-signed char prev_combo_event_type[4];
-__int32 prev_combo_event_type_Size() const {return 4;};
-signed char prev_combo_check_point[4];
-__int32 prev_combo_check_point_Size() const {return 4;};
-__int16 prev_combo_result[4];
-__int32 prev_combo_result_Size() const {return 4;};
+__int32 prev_combo_id[6];
+__int32 prev_combo_id_Size() const {return 6;};
+signed char prev_combo_event_type[6];
+__int32 prev_combo_event_type_Size() const {return 6;};
+signed char prev_combo_check_point[6];
+__int32 prev_combo_check_point_Size() const {return 6;};
+__int16 prev_combo_result[6];
+__int32 prev_combo_result_Size() const {return 6;};
 signed char prev_combo_1_result[8];
 __int32 prev_combo_1_result_Size() const {return 8;};
 signed char prev_combo_2_result[8];
@@ -133,6 +133,10 @@ signed char prev_combo_3_result[8];
 __int32 prev_combo_3_result_Size() const {return 8;};
 signed char prev_combo_4_result[8];
 __int32 prev_combo_4_result_Size() const {return 8;};
+signed char prev_combo_5_result[8];
+__int32 prev_combo_5_result_Size() const {return 8;};
+signed char prev_combo_6_result[8];
+__int32 prev_combo_6_result_Size() const {return 8;};
 signed char last_event_type[2];
 __int32 last_event_type_Size() const {return 2;};
 __int16 last_event_result[2];
@@ -153,7 +157,7 @@ __int32 fail_recycle_group_id_Size() const {return 4;};
 signed char fail_recycle_group_op;
 BnsTables::Shared::TableRef soul_mask[2];
 __int32 soul_mask_Size() const {return 2;};
-int soul_mask_tableId() const {return 413;};
+int soul_mask_tableId() const {return 425;};
 bool fail_soulmask_except_normal;
 bool is_special_skill;
 signed char lockon_skill_type;
@@ -205,8 +209,8 @@ signed char simple_context_fail_recycle_group_id[4];
 __int32 simple_context_fail_recycle_group_id_Size() const {return 4;};
 signed char simple_context_fail_recycle_group_op;
 
-		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(7, 0); }
-		static __int16 TableId() { return 367; }
+		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(8, 0); }
+		static __int16 TableId() { return 376; }
 		static __int32 SubType() { return -1; }
 		enum class stance {
 			stance_none = 0,
@@ -783,6 +787,7 @@ signed char simple_context_fail_recycle_group_op;
 			pirdeuboseu_1 = 189,
 			pirdeuboseu_2 = 190,
 			pirdeuboseu_3 = 191,
+			bongswae = 192,
 		};
 
 		enum class success_target_dead_state {

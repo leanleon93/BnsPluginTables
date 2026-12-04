@@ -25,7 +25,7 @@ signed char production_id;
 char Pad0[1];
 __int16 production_exp;
 BnsTables::Shared::TableRef faction;
-int faction_tableId() const {return 141;};
+int faction_tableId() const {return 143;};
 __int16 faction_reputation;
 
 		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(0, 0); }
@@ -47,6 +47,7 @@ __int16 faction_reputation;
 			gathering_type_5 = 12,
 			gathering_type_6 = 13,
 			gathering_type_7 = 14,
+			production_type_all = 15,
 		};
 	};
 #pragma pack(pop)

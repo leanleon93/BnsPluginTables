@@ -23,7 +23,7 @@ namespace BnsTables::KR {
 		wchar_t* alias;
 wchar_t* name;
 BnsTables::Shared::TableRef name2;
-int name2_tableId() const {return 448;};
+int name2_tableId() const {return 456;};
 signed char sort_id;
 signed char unique_group;
 signed char target_type;
@@ -257,6 +257,7 @@ signed char check_around_op;
 			pirdeuboseu_1 = 189,
 			pirdeuboseu_2 = 190,
 			pirdeuboseu_3 = 191,
+			bongswae = 192,
 		};
 
 		enum class check_fail_effect_flag {
