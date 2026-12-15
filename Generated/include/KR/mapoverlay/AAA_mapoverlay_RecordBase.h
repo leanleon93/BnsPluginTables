@@ -34,7 +34,7 @@ BnsTables::Shared::TableRef area;
 int area_tableId() const {return 109;};
 
 		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(0, 8); }
-		static __int16 TableId() { return 271; }
+		static __int16 TableId() { return 272; }
 		static __int32 SubType() { return -1; }
 
 	};

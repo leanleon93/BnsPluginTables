@@ -10,7 +10,7 @@ namespace BnsTables::KR {
 	{
 	public:
 		BnsTables::Shared::TableRef strategic_skill;
-int strategic_skill_tableId() const {return 377;};
+int strategic_skill_tableId() const {return 378;};
 bool unlimited;
 signed char bullet_count;
 

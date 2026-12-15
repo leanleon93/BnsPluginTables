@@ -797,7 +797,7 @@ int consume_order_tableId() const {return 70;};
 __int64 charge_amount_per_interval_by_day_of_week[7];
 __int32 charge_amount_per_interval_by_day_of_week_Size() const {return 7;};
 
-		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(18, 0); }
+		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(19, 0); }
 		static __int16 TableId() { return 70; }
 		static __int32 SubType() { return -1; }
 		enum class publisher {
@@ -814,6 +814,7 @@ __int32 charge_amount_per_interval_by_day_of_week_Size() const {return 7;};
 		enum class target_type {
 			character = 0,
 			account = 1,
+			world_account = 2,
 		};
 
 		enum class charge_interval {

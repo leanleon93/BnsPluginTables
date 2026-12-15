@@ -22,9 +22,9 @@ namespace BnsTables::KR {
 		__declspec(align(8)) Key key;
 		wchar_t* alias;
 BnsTables::Shared::TableRef zone;
-int zone_tableId() const {return 514;};
+int zone_tableId() const {return 515;};
 BnsTables::Shared::TableRef cost_item;
-int cost_item_tableId() const {return 212;};
+int cost_item_tableId() const {return 213;};
 signed char required_level;
 signed char required_mastery_level;
 __int16 required_quest_id[2];
@@ -37,7 +37,7 @@ __int32 appearance_Size() const {return 7;};
 int appearance_tableId() const {return 91;};
 
 		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(3, 2); }
-		static __int16 TableId() { return 246; }
+		static __int16 TableId() { return 247; }
 		static __int32 SubType() { return -1; }
 
 	};

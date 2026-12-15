@@ -22,7 +22,7 @@ namespace BnsTables::KR {
 		__declspec(align(8)) Key key;
 		wchar_t* alias;
 BnsTables::Shared::TableRef npc;
-int npc_tableId() const {return 291;};
+int npc_tableId() const {return 292;};
 BnsTables::Shared::TableRef spawn_alarm_message;
 int spawn_alarm_message_tableId() const {return 167;};
 

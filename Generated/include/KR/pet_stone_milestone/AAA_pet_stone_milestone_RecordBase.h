@@ -24,10 +24,10 @@ namespace BnsTables::KR {
 __int16 required_count;
 char Pad0[2];
 BnsTables::Shared::TableRef membership_benefit;
-int membership_benefit_tableId() const {return 283;};
+int membership_benefit_tableId() const {return 284;};
 
 		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(2, 2); }
-		static __int16 TableId() { return 321; }
+		static __int16 TableId() { return 322; }
 		static __int32 SubType() { return -1; }
 
 	};

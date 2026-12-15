@@ -10,7 +10,7 @@ namespace BnsTables::KR {
 	{
 	public:
 		BnsTables::Shared::TableRef systematization;
-int systematization_tableId() const {return 405;};
+int systematization_tableId() const {return 406;};
 __int16 damage_rate;
 
 		static __int32 SubType() { return 957; }

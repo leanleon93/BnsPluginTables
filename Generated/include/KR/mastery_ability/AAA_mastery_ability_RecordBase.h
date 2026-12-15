@@ -116,7 +116,7 @@ char Pad8[2];
 __int32 attack_attribute_modify;
 
 		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(1, 0); }
-		static __int16 TableId() { return 278; }
+		static __int16 TableId() { return 279; }
 		static __int32 SubType() { return -1; }
 		enum class race {
 			race_none = 0,

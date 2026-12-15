@@ -24,15 +24,15 @@ namespace BnsTables::KR {
 signed char item_grade;
 char Pad0[2];
 BnsTables::Shared::TableRef grade_name;
-int grade_name_tableId() const {return 467;};
+int grade_name_tableId() const {return 468;};
 __int32 mileage_max;
 BnsTables::Shared::TableRef reward_item;
-int reward_item_tableId() const {return 212;};
+int reward_item_tableId() const {return 213;};
 __int32 reward_item_count;
 bool use_mileage;
 
 		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(2, 0); }
-		static __int16 TableId() { return 211; }
+		static __int16 TableId() { return 212; }
 		static __int32 SubType() { return -1; }
 		enum class item_type {
 			star_stone = 0,
