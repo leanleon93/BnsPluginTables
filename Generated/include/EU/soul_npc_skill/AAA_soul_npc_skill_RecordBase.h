@@ -23,14 +23,14 @@ namespace BnsTables::EU {
 		wchar_t* alias;
 BnsTables::Shared::TableRef skill3[10];
 __int32 skill3_Size() const {return 10;};
-int skill3_tableId() const {return 377;};
+int skill3_tableId() const {return 378;};
 wchar_t* soul_particle;
 wchar_t* target_ui_imageset;
 BnsTables::Shared::TableRef soul_tooltip;
-int soul_tooltip_tableId() const {return 467;};
+int soul_tooltip_tableId() const {return 468;};
 
 		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(0, 4); }
-		static __int16 TableId() { return 437; }
+		static __int16 TableId() { return 438; }
 		static __int32 SubType() { return -1; }
 
 	};

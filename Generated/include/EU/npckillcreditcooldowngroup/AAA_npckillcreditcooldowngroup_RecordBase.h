@@ -25,14 +25,14 @@ bool enable;
 char Pad0[3];
 BnsTables::Shared::TableRef npc[10];
 __int32 npc_Size() const {return 10;};
-int npc_tableId() const {return 291;};
+int npc_tableId() const {return 292;};
 __int16 cooldown_minute;
 char Pad1[2];
 BnsTables::Shared::TableRef group_name;
-int group_name_tableId() const {return 467;};
+int group_name_tableId() const {return 468;};
 
 		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(1, 0); }
-		static __int16 TableId() { return 293; }
+		static __int16 TableId() { return 294; }
 		static __int32 SubType() { return -1; }
 
 	};

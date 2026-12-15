@@ -26,12 +26,12 @@ wchar_t* cinema_resource_name;
 wchar_t* teen_cinema_name;
 wchar_t* teen_cinema_resource_name;
 BnsTables::Shared::TableRef costume;
-int costume_tableId() const {return 212;};
+int costume_tableId() const {return 213;};
 signed char skippable;
 bool point_camera;
 bool nameplate_visible;
 
-		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(1, 1); }
+		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(2, 0); }
 		static __int16 TableId() { return 57; }
 		static __int32 SubType() { return -1; }
 		enum class skippable {

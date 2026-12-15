@@ -11,9 +11,9 @@ namespace BnsTables::EU {
 	public:
 		char Pad_sub_0[3];
 BnsTables::Shared::TableRef boast_from_random_store;
-int boast_from_random_store_tableId() const {return 343;};
+int boast_from_random_store_tableId() const {return 344;};
 BnsTables::Shared::TableRef boast_item;
-int boast_item_tableId() const {return 212;};
+int boast_item_tableId() const {return 213;};
 
 		static __int32 SubType() { return 2; }
 	};

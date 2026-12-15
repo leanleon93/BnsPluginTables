@@ -23,10 +23,10 @@ namespace BnsTables::EU {
 		wchar_t* alias;
 wchar_t* specialization_tag_imageset;
 BnsTables::Shared::TableRef description;
-int description_tableId() const {return 467;};
+int description_tableId() const {return 468;};
 
 		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(1, 0); }
-		static __int16 TableId() { return 255; }
+		static __int16 TableId() { return 256; }
 		static __int32 SubType() { return -1; }
 
 	};

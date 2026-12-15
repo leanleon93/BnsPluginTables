@@ -22,11 +22,11 @@ namespace BnsTables::EU {
 		__declspec(align(8)) Key key;
 		wchar_t* alias;
 BnsTables::Shared::TableRef name;
-int name_tableId() const {return 467;};
+int name_tableId() const {return 468;};
 signed char ticket_type;
 char Pad0[3];
 BnsTables::Shared::TableRef ticket_item;
-int ticket_item_tableId() const {return 212;};
+int ticket_item_tableId() const {return 213;};
 __int16 ticket_item_count;
 bool ticket_enable;
 

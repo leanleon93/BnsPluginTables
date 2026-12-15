@@ -10,7 +10,7 @@ namespace BnsTables::EU {
 	{
 	public:
 		BnsTables::Shared::TableRef quest;
-int quest_tableId() const {return 331;};
+int quest_tableId() const {return 332;};
 
 		static __int32 SubType() { return 15; }
 	};

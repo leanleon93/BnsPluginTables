@@ -29,17 +29,17 @@ namespace BnsTables::EU {
 signed char chnnelid;
 char Pad0[3];
 BnsTables::Shared::TableRef name;
-int name_tableId() const {return 467;};
+int name_tableId() const {return 468;};
 BnsTables::Shared::TableRef name_party_number;
-int name_party_number_tableId() const {return 467;};
+int name_party_number_tableId() const {return 468;};
 BnsTables::Shared::TableRef district;
 int district_tableId() const {return 110;};
 BnsTables::Shared::TableRef map_group_1;
-int map_group_1_tableId() const {return 267;};
+int map_group_1_tableId() const {return 268;};
 signed char arrange_type;
 char Pad1[3];
 BnsTables::Shared::TableRef group_name;
-int group_name_tableId() const {return 467;};
+int group_name_tableId() const {return 468;};
 signed char grade;
 char Pad2[1];
 __int16 auto_recruittime;
@@ -47,11 +47,11 @@ bool use_team_type;
 bool use_difficulty_type[3];
 __int32 use_difficulty_type_Size() const {return 3;};
 BnsTables::Shared::TableRef interdungeon;
-int interdungeon_tableId() const {return 204;};
+int interdungeon_tableId() const {return 205;};
 BnsTables::Shared::TableRef party_match;
-int party_match_tableId() const {return 301;};
+int party_match_tableId() const {return 302;};
 BnsTables::Shared::TableRef teleport;
-int teleport_tableId() const {return 463;};
+int teleport_tableId() const {return 464;};
 BnsTables::Shared::TableRef dungeon;
 int dungeon_tableId() const {return 123;};
 __int32 guide_movie_id;
@@ -59,7 +59,7 @@ bool show_party_search_panel;
 bool dungeon_reward_event;
 
 		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(2, 1); }
-		static __int16 TableId() { return 300; }
+		static __int16 TableId() { return 301; }
 		static __int32 SubType() { return -1; }
 		enum class chnnelid {
 			none = 0,

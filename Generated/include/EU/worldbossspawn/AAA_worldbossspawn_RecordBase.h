@@ -22,19 +22,19 @@ namespace BnsTables::EU {
 		__declspec(align(8)) Key key;
 		wchar_t* alias;
 BnsTables::Shared::TableRef npc;
-int npc_tableId() const {return 291;};
+int npc_tableId() const {return 292;};
 BnsTables::Shared::TableRef reward;
-int reward_tableId() const {return 504;};
+int reward_tableId() const {return 505;};
 BnsTables::Shared::TableRef teleport;
-int teleport_tableId() const {return 463;};
+int teleport_tableId() const {return 464;};
 signed char recommand_level;
 char Pad0[3];
 BnsTables::Shared::TableRef description;
-int description_tableId() const {return 467;};
+int description_tableId() const {return 468;};
 wchar_t* symbol_imageset;
 
 		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(3, 4); }
-		static __int16 TableId() { return 505; }
+		static __int16 TableId() { return 506; }
 		static __int32 SubType() { return -1; }
 
 	};

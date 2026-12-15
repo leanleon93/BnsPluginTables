@@ -27,26 +27,26 @@ BnsTables::Shared::TableRef faction[2];
 __int32 faction_Size() const {return 2;};
 int faction_tableId() const {return 146;};
 BnsTables::Shared::TableRef required_complete_quest;
-int required_complete_quest_tableId() const {return 331;};
+int required_complete_quest_tableId() const {return 332;};
 signed char faction_level_check_type;
 char Pad1[3];
 BnsTables::Shared::TableRef talk_message;
-int talk_message_tableId() const {return 297;};
+int talk_message_tableId() const {return 298;};
 BnsTables::Shared::TableRef indicator_social;
-int indicator_social_tableId() const {return 201;};
+int indicator_social_tableId() const {return 202;};
 BnsTables::Shared::TableRef approach_social;
-int approach_social_tableId() const {return 429;};
+int approach_social_tableId() const {return 430;};
 BnsTables::Shared::TableRef idle;
-int idle_tableId() const {return 199;};
+int idle_tableId() const {return 200;};
 bool idle_visible;
 char Pad2[3];
 BnsTables::Shared::TableRef idle_start;
-int idle_start_tableId() const {return 429;};
+int idle_start_tableId() const {return 430;};
 BnsTables::Shared::TableRef idle_end;
-int idle_end_tableId() const {return 429;};
+int idle_end_tableId() const {return 430;};
 
 		static BnsTables::Shared::TableVersion Version() { return BnsTables::Shared::TableVersion(0, 5); }
-		static __int16 TableId() { return 295; }
+		static __int16 TableId() { return 296; }
 		static __int32 SubType() { return -1; }
 		enum class faction_check_type {
 			is = 0,
